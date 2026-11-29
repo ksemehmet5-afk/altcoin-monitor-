@@ -1,16 +1,1 @@
-{
-  "ONDO-USDT-SWAP_LONG": {
-    "symbol": "ONDO-USDT-SWAP",
-    "direction": "LONG",
-    "target_level": 0.2913175,
-    "created_time": "2026-11-29T00:00:14.662153+00:00",
-    "score": 42
-  },
-  "WIF-USDT-SWAP_LONG": {
-    "symbol": "WIF-USDT-SWAP",
-    "direction": "LONG",
-    "target_level": 0.13545,
-    "created_time": "2026-11-29T00:00:14.662153+00:00",
-    "score": 60
-  }
-}
+{}
