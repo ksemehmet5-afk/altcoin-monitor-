@@ -1,1 +1,16 @@
-{}
+{
+  "BTW-USDT-SWAP_LONG": {
+    "symbol": "BTW-USDT-SWAP",
+    "direction": "LONG",
+    "target_level": 2.4708237499999997,
+    "created_time": "2026-12-02T19:18:42.241934+00:00",
+    "score": 62
+  },
+  "USELESS-USDT-SWAP_LONG": {
+    "symbol": "USELESS-USDT-SWAP",
+    "direction": "LONG",
+    "target_level": 0.101169375,
+    "created_time": "2026-12-02T19:18:42.241934+00:00",
+    "score": 52
+  }
+}
