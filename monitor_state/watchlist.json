@@ -1,23 +1,16 @@
 {
-  "ALGO-USDT-SWAP_SHORT": {
-    "symbol": "ALGO-USDT-SWAP",
+  "BZ-USDT-SWAP_SHORT": {
+    "symbol": "BZ-USDT-SWAP",
     "direction": "SHORT",
-    "target_level": 0.101744,
-    "created_time": "2026-12-04T10:15:10.656887+00:00",
-    "score": 49
+    "target_level": 92.937375,
+    "created_time": "2026-12-04T19:07:06.311751+00:00",
+    "score": 56
   },
-  "RIVER-USDT-SWAP_LONG": {
-    "symbol": "RIVER-USDT-SWAP",
-    "direction": "LONG",
-    "target_level": 0.86021125,
-    "created_time": "2026-12-04T10:15:10.656887+00:00",
-    "score": 70
-  },
-  "STRK-USDT-SWAP_SHORT": {
-    "symbol": "STRK-USDT-SWAP",
+  "MON-USDT-SWAP_SHORT": {
+    "symbol": "MON-USDT-SWAP",
     "direction": "SHORT",
-    "target_level": 0.033372,
-    "created_time": "2026-12-04T10:15:10.656887+00:00",
-    "score": 49
+    "target_level": 0.008546625,
+    "created_time": "2026-12-04T19:07:06.311751+00:00",
+    "score": 32
   }
 }
