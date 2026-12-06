@@ -1,1 +1,23 @@
-{}
+{
+  "AKE-USDT-SWAP_LONG": {
+    "symbol": "AKE-USDT-SWAP",
+    "direction": "LONG",
+    "target_level": 0.000458595,
+    "created_time": "2026-12-06T08:10:04.765272+00:00",
+    "score": 65
+  },
+  "STRK-USDT-SWAP_SHORT": {
+    "symbol": "STRK-USDT-SWAP",
+    "direction": "SHORT",
+    "target_level": 0.06475349999999999,
+    "created_time": "2026-12-06T08:10:04.765272+00:00",
+    "score": 74
+  },
+  "XPL-USDT-SWAP_SHORT": {
+    "symbol": "XPL-USDT-SWAP",
+    "direction": "SHORT",
+    "target_level": 0.02408925,
+    "created_time": "2026-12-06T08:10:04.765272+00:00",
+    "score": 42
+  }
+}
