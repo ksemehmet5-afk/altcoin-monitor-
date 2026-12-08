@@ -1,44 +1,9 @@
 {
-  "SOXS-USDT-SWAP_SHORT": {
-    "symbol": "SOXS-USDT-SWAP",
-    "direction": "SHORT",
-    "target_level": 49.79875,
-    "created_time": "2026-12-08T04:43:53.822250+00:00",
-    "score": 51
-  },
-  "UNITREE-USDT-SWAP_SHORT": {
-    "symbol": "UNITREE-USDT-SWAP",
-    "direction": "SHORT",
-    "target_level": 112.989,
-    "created_time": "2026-12-08T04:43:53.822250+00:00",
-    "score": 80
-  },
-  "ZETA-USDT-SWAP_LONG": {
-    "symbol": "ZETA-USDT-SWAP",
+  "NVDA-USDT-SWAP_LONG": {
+    "symbol": "NVDA-USDT-SWAP",
     "direction": "LONG",
-    "target_level": 0.056751625,
-    "created_time": "2026-12-08T04:43:53.822250+00:00",
-    "score": 46
-  },
-  "ZHIPU-USDT-SWAP_LONG": {
-    "symbol": "ZHIPU-USDT-SWAP",
-    "direction": "LONG",
-    "target_level": 49.18875,
-    "created_time": "2026-12-08T04:43:53.822250+00:00",
-    "score": 72
-  },
-  "ZHONGJI-USDT-SWAP_LONG": {
-    "symbol": "ZHONGJI-USDT-SWAP",
-    "direction": "LONG",
-    "target_level": 65.34075,
-    "created_time": "2026-12-08T04:43:53.822250+00:00",
-    "score": 69
-  },
-  "ZK-USDT-SWAP_SHORT": {
-    "symbol": "ZK-USDT-SWAP",
-    "direction": "SHORT",
-    "target_level": 0.0073173375,
-    "created_time": "2026-12-08T04:43:53.822250+00:00",
-    "score": 56
+    "target_level": 128.009625,
+    "created_time": "2026-12-08T15:57:59.979161+00:00",
+    "score": 57
   }
 }
