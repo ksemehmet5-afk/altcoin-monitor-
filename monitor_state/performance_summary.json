@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-07T16:04:49.825229+00:00",
-  "total_signals": 1395,
+  "last_updated": "2026-12-08T04:50:48.137864+00:00",
+  "total_signals": 1396,
   "pending": 1,
-  "resolved": 1394,
-  "wins": 510,
+  "resolved": 1395,
+  "wins": 511,
   "losses": 786,
   "flats": 98,
-  "win_rate_pct": 39.35,
-  "avg_win_pct": 5.023,
+  "win_rate_pct": 39.4,
+  "avg_win_pct": 5.046,
   "avg_loss_pct": -3.516,
-  "expectancy_pct_per_trade": -0.146
+  "expectancy_pct_per_trade": -0.133
 }
