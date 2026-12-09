@@ -1,9 +1,23 @@
 {
-  "NVDA-USDT-SWAP_LONG": {
-    "symbol": "NVDA-USDT-SWAP",
-    "direction": "LONG",
-    "target_level": 128.009625,
-    "created_time": "2026-12-08T15:57:59.979161+00:00",
-    "score": 57
+  "EDEN-USDT-SWAP_SHORT": {
+    "symbol": "EDEN-USDT-SWAP",
+    "direction": "SHORT",
+    "target_level": 0.08902912499999999,
+    "created_time": "2026-12-09T01:39:33.263806+00:00",
+    "score": 71
+  },
+  "ZETA-USDT-SWAP_SHORT": {
+    "symbol": "ZETA-USDT-SWAP",
+    "direction": "SHORT",
+    "target_level": 0.07027525000000001,
+    "created_time": "2026-12-09T01:39:33.263806+00:00",
+    "score": 79
+  },
+  "ZHIPU-USDT-SWAP_SHORT": {
+    "symbol": "ZHIPU-USDT-SWAP",
+    "direction": "SHORT",
+    "target_level": 48.97225,
+    "created_time": "2026-12-09T01:39:33.263806+00:00",
+    "score": 52
   }
 }
