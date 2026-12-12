@@ -1,9 +1,16 @@
 {
-  "BTW-USDT-SWAP_SHORT": {
-    "symbol": "BTW-USDT-SWAP",
-    "direction": "SHORT",
-    "target_level": 4.8934125,
-    "created_time": "2026-12-12T03:20:51.125846+00:00",
-    "score": 93
+  "AKE-USDT-SWAP_LONG": {
+    "symbol": "AKE-USDT-SWAP",
+    "direction": "LONG",
+    "target_level": 0.00057423125,
+    "created_time": "2026-12-12T18:39:52.675372+00:00",
+    "score": 61
+  },
+  "PONS-USDT-SWAP_LONG": {
+    "symbol": "PONS-USDT-SWAP",
+    "direction": "LONG",
+    "target_level": 0.147838625,
+    "created_time": "2026-12-12T18:39:52.675372+00:00",
+    "score": 68
   }
 }
