@@ -1,16 +1,23 @@
 {
-  "AKE-USDT-SWAP_LONG": {
-    "symbol": "AKE-USDT-SWAP",
+  "EDEN-USDT-SWAP_LONG": {
+    "symbol": "EDEN-USDT-SWAP",
     "direction": "LONG",
-    "target_level": 0.00057423125,
-    "created_time": "2026-12-12T18:39:52.675372+00:00",
-    "score": 61
+    "target_level": 0.101110125,
+    "created_time": "2026-12-13T07:43:42.658412+00:00",
+    "score": 60
   },
-  "PONS-USDT-SWAP_LONG": {
-    "symbol": "PONS-USDT-SWAP",
+  "RIVER-USDT-SWAP_LONG": {
+    "symbol": "RIVER-USDT-SWAP",
     "direction": "LONG",
-    "target_level": 0.147838625,
-    "created_time": "2026-12-12T18:39:52.675372+00:00",
-    "score": 68
+    "target_level": 1.0910825,
+    "created_time": "2026-12-13T07:43:42.658412+00:00",
+    "score": 56
+  },
+  "STRK-USDT-SWAP_SHORT": {
+    "symbol": "STRK-USDT-SWAP",
+    "direction": "SHORT",
+    "target_level": 0.0381965,
+    "created_time": "2026-12-13T07:43:42.658412+00:00",
+    "score": 45
   }
 }
