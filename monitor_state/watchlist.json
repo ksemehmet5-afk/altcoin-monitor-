@@ -1,16 +1,23 @@
 {
-  "ENA-USDT-SWAP_LONG": {
-    "symbol": "ENA-USDT-SWAP",
+  "JELLYJELLY-USDT-SWAP_LONG": {
+    "symbol": "JELLYJELLY-USDT-SWAP",
     "direction": "LONG",
-    "target_level": 0.10992850000000001,
-    "created_time": "2026-12-17T08:52:04.956834+00:00",
-    "score": 54
+    "target_level": 0.06801575,
+    "created_time": "2026-12-17T15:30:20.979859+00:00",
+    "score": 52
   },
-  "INIT-USDT-SWAP_LONG": {
-    "symbol": "INIT-USDT-SWAP",
+  "MRNA-USDT-SWAP_LONG": {
+    "symbol": "MRNA-USDT-SWAP",
     "direction": "LONG",
-    "target_level": 0.20443225000000004,
-    "created_time": "2026-12-17T08:52:04.956834+00:00",
-    "score": 60
+    "target_level": 272.54625,
+    "created_time": "2026-12-17T15:30:20.979859+00:00",
+    "score": 70
+  },
+  "WLD-USDT-SWAP_SHORT": {
+    "symbol": "WLD-USDT-SWAP",
+    "direction": "SHORT",
+    "target_level": 0.22953375000000004,
+    "created_time": "2026-12-17T15:30:20.979859+00:00",
+    "score": 41
   }
 }
