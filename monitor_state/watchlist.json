@@ -1,9 +1,16 @@
 {
-  "O-USDT-SWAP_LONG": {
-    "symbol": "O-USDT-SWAP",
-    "direction": "LONG",
-    "target_level": 0.99332625,
-    "created_time": "2026-12-17T19:57:21.672427+00:00",
-    "score": 60
+  "EDEN-USDT-SWAP_SHORT": {
+    "symbol": "EDEN-USDT-SWAP",
+    "direction": "SHORT",
+    "target_level": 0.063149625,
+    "created_time": "2026-12-18T02:32:24.208828+00:00",
+    "score": 73
+  },
+  "STRK-USDT-SWAP_SHORT": {
+    "symbol": "STRK-USDT-SWAP",
+    "direction": "SHORT",
+    "target_level": 0.04202575,
+    "created_time": "2026-12-18T02:32:24.208828+00:00",
+    "score": 44
   }
 }
