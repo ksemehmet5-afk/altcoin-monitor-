@@ -1,44 +1,23 @@
 {
-  "DOGE-USDT-SWAP_LONG": {
-    "symbol": "DOGE-USDT-SWAP",
-    "direction": "LONG",
-    "target_level": 0.049266375,
-    "created_time": "2026-12-19T02:13:55.899084+00:00",
-    "score": 55
-  },
-  "INIT-USDT-SWAP_SHORT": {
-    "symbol": "INIT-USDT-SWAP",
+  "EDEN-USDT-SWAP_SHORT": {
+    "symbol": "EDEN-USDT-SWAP",
     "direction": "SHORT",
-    "target_level": 0.28013849999999996,
-    "created_time": "2026-12-19T02:13:55.899084+00:00",
-    "score": 59
+    "target_level": 0.0809025,
+    "created_time": "2026-12-19T07:55:28.911118+00:00",
+    "score": 79
   },
-  "MMT-USDT-SWAP_SHORT": {
+  "MMT-USDT-SWAP_LONG": {
     "symbol": "MMT-USDT-SWAP",
-    "direction": "SHORT",
-    "target_level": 0.1622025,
-    "created_time": "2026-12-19T02:13:55.899084+00:00",
-    "score": 62
-  },
-  "PONS-USDT-SWAP_LONG": {
-    "symbol": "PONS-USDT-SWAP",
     "direction": "LONG",
-    "target_level": 0.15554125,
-    "created_time": "2026-12-19T02:13:55.899084+00:00",
-    "score": 61
+    "target_level": 0.17034375,
+    "created_time": "2026-12-19T07:55:28.911118+00:00",
+    "score": 51
   },
-  "SHIB-USDT-SWAP_LONG": {
-    "symbol": "SHIB-USDT-SWAP",
+  "PEPE-USDT-SWAP_LONG": {
+    "symbol": "PEPE-USDT-SWAP",
     "direction": "LONG",
-    "target_level": 3.29295e-06,
-    "created_time": "2026-12-19T02:13:55.899084+00:00",
-    "score": 41
-  },
-  "USELESS-USDT-SWAP_LONG": {
-    "symbol": "USELESS-USDT-SWAP",
-    "direction": "LONG",
-    "target_level": 0.09991525000000001,
-    "created_time": "2026-12-19T02:13:55.899084+00:00",
-    "score": 42
+    "target_level": 4.193418749999999e-06,
+    "created_time": "2026-12-19T07:55:28.911118+00:00",
+    "score": 52
   }
 }
