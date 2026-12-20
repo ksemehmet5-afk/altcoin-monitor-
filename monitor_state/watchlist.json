@@ -1,1 +1,16 @@
-{}
+{
+  "BTW-USDT-SWAP_SHORT": {
+    "symbol": "BTW-USDT-SWAP",
+    "direction": "SHORT",
+    "target_level": 1.977455,
+    "created_time": "2026-12-20T18:58:17.922988+00:00",
+    "score": 75
+  },
+  "STRK-USDT-SWAP_SHORT": {
+    "symbol": "STRK-USDT-SWAP",
+    "direction": "SHORT",
+    "target_level": 0.055952375,
+    "created_time": "2026-12-20T18:58:17.922988+00:00",
+    "score": 43
+  }
+}
