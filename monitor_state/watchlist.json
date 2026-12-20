@@ -1,9 +1,1 @@
-{
-  "INIT-USDT-SWAP_LONG": {
-    "symbol": "INIT-USDT-SWAP",
-    "direction": "LONG",
-    "target_level": 0.28030187500000003,
-    "created_time": "2026-12-20T02:21:42.621642+00:00",
-    "score": 62
-  }
-}
+{}
