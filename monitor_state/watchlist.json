@@ -1,9 +1,9 @@
 {
-  "STRK-USDT-SWAP_SHORT": {
-    "symbol": "STRK-USDT-SWAP",
-    "direction": "SHORT",
-    "target_level": 0.055952375,
-    "created_time": "2026-12-20T18:58:17.922988+00:00",
-    "score": 43
+  "SKHYNIX-USDT-SWAP_LONG": {
+    "symbol": "SKHYNIX-USDT-SWAP",
+    "direction": "LONG",
+    "target_level": 906.8149999999999,
+    "created_time": "2026-12-21T01:13:19.035737+00:00",
+    "score": 73
   }
 }
