@@ -1,30 +1,16 @@
 {
-  "ANTHROPIC-USDT-SWAP_SHORT": {
-    "symbol": "ANTHROPIC-USDT-SWAP",
+  "BTW-USDT-SWAP_SHORT": {
+    "symbol": "BTW-USDT-SWAP",
     "direction": "SHORT",
-    "target_level": 152.9685,
-    "created_time": "2026-12-23T16:57:18.611552+00:00",
-    "score": 73
+    "target_level": 1.13875875,
+    "created_time": "2026-12-23T21:47:51.454351+00:00",
+    "score": 52
   },
-  "HOME-USDT-SWAP_SHORT": {
-    "symbol": "HOME-USDT-SWAP",
-    "direction": "SHORT",
-    "target_level": 0.00854955,
-    "created_time": "2026-12-23T16:57:18.611552+00:00",
-    "score": 67
-  },
-  "WLD-USDT-SWAP_SHORT": {
-    "symbol": "WLD-USDT-SWAP",
-    "direction": "SHORT",
-    "target_level": 0.26000999999999996,
-    "created_time": "2026-12-23T16:57:18.611552+00:00",
-    "score": 55
-  },
-  "ZHIPU-USDT-SWAP_LONG": {
-    "symbol": "ZHIPU-USDT-SWAP",
+  "VVV-USDT-SWAP_LONG": {
+    "symbol": "VVV-USDT-SWAP",
     "direction": "LONG",
-    "target_level": 58.88875,
-    "created_time": "2026-12-23T16:57:18.611552+00:00",
-    "score": 76
+    "target_level": 31.359050000000003,
+    "created_time": "2026-12-23T21:47:51.454351+00:00",
+    "score": 45
   }
 }
