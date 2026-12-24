@@ -1,23 +1,44 @@
 {
-  "MINIMAX-USDT-SWAP_LONG": {
-    "symbol": "MINIMAX-USDT-SWAP",
+  "ARB-USDT-SWAP_LONG": {
+    "symbol": "ARB-USDT-SWAP",
     "direction": "LONG",
-    "target_level": 31.916000000000004,
-    "created_time": "2026-12-24T02:04:43.993135+00:00",
-    "score": 61
+    "target_level": 0.11109375,
+    "created_time": "2026-12-24T08:45:51.314623+00:00",
+    "score": 50
   },
-  "UNITREE-USDT-SWAP_LONG": {
-    "symbol": "UNITREE-USDT-SWAP",
+  "INJ-USDT-SWAP_LONG": {
+    "symbol": "INJ-USDT-SWAP",
     "direction": "LONG",
-    "target_level": 105.65675,
-    "created_time": "2026-12-24T02:04:43.993135+00:00",
-    "score": 51
+    "target_level": 5.1478375,
+    "created_time": "2026-12-24T08:45:51.314623+00:00",
+    "score": 40
   },
-  "ZHONGJI-USDT-SWAP_LONG": {
-    "symbol": "ZHONGJI-USDT-SWAP",
+  "KORU-USDT-SWAP_SHORT": {
+    "symbol": "KORU-USDT-SWAP",
+    "direction": "SHORT",
+    "target_level": 6.62815,
+    "created_time": "2026-12-24T08:45:51.314623+00:00",
+    "score": 85
+  },
+  "PUMP-USDT-SWAP_LONG": {
+    "symbol": "PUMP-USDT-SWAP",
     "direction": "LONG",
-    "target_level": 57.203,
-    "created_time": "2026-12-24T02:04:43.993135+00:00",
-    "score": 70
+    "target_level": 0.0029368249999999997,
+    "created_time": "2026-12-24T08:45:51.314623+00:00",
+    "score": 71
+  },
+  "STRK-USDT-SWAP_LONG": {
+    "symbol": "STRK-USDT-SWAP",
+    "direction": "LONG",
+    "target_level": 0.056415875,
+    "created_time": "2026-12-24T08:45:51.314623+00:00",
+    "score": 57
+  },
+  "USELESS-USDT-SWAP_LONG": {
+    "symbol": "USELESS-USDT-SWAP",
+    "direction": "LONG",
+    "target_level": 0.118727125,
+    "created_time": "2026-12-24T08:45:51.314623+00:00",
+    "score": 43
   }
 }
