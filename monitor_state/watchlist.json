@@ -1,9 +1,9 @@
 {
-  "TRUMP-USDT-SWAP_LONG": {
-    "symbol": "TRUMP-USDT-SWAP",
+  "HOME-USDT-SWAP_LONG": {
+    "symbol": "HOME-USDT-SWAP",
     "direction": "LONG",
-    "target_level": 0.7877287500000001,
-    "created_time": "2026-12-25T07:49:40.463666+00:00",
-    "score": 53
+    "target_level": 0.00896225,
+    "created_time": "2026-12-25T15:21:51.289915+00:00",
+    "score": 60
   }
 }
