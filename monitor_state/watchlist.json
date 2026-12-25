@@ -1,9 +1,16 @@
 {
-  "HOME-USDT-SWAP_LONG": {
-    "symbol": "HOME-USDT-SWAP",
+  "CAP-USDT-SWAP_LONG": {
+    "symbol": "CAP-USDT-SWAP",
     "direction": "LONG",
-    "target_level": 0.00896225,
-    "created_time": "2026-12-25T15:21:51.289915+00:00",
-    "score": 60
+    "target_level": 0.105178625,
+    "created_time": "2026-12-25T20:43:34.092075+00:00",
+    "score": 42
+  },
+  "LIT-USDT-SWAP_LONG": {
+    "symbol": "LIT-USDT-SWAP",
+    "direction": "LONG",
+    "target_level": 2.62557,
+    "created_time": "2026-12-25T20:43:34.092075+00:00",
+    "score": 67
   }
 }
