@@ -1,1 +1,9 @@
-{}
+{
+  "PIEVERSE-USDT-SWAP_LONG": {
+    "symbol": "PIEVERSE-USDT-SWAP",
+    "direction": "LONG",
+    "target_level": 4.26056875,
+    "created_time": "2026-12-26T13:42:42.870883+00:00",
+    "score": 45
+  }
+}
