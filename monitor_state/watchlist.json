@@ -1,9 +1,23 @@
 {
-  "HOME-USDT-SWAP_SHORT": {
-    "symbol": "HOME-USDT-SWAP",
+  "SAMSUNG-USDT-SWAP_SHORT": {
+    "symbol": "SAMSUNG-USDT-SWAP",
     "direction": "SHORT",
-    "target_level": 0.009227200000000001,
-    "created_time": "2026-12-27T19:19:24.561129+00:00",
-    "score": 71
+    "target_level": 134.225,
+    "created_time": "2026-12-28T02:49:50.714183+00:00",
+    "score": 45
+  },
+  "UNITREE-USDT-SWAP_SHORT": {
+    "symbol": "UNITREE-USDT-SWAP",
+    "direction": "SHORT",
+    "target_level": 104.9535,
+    "created_time": "2026-12-28T02:49:50.714183+00:00",
+    "score": 61
+  },
+  "ZHONGJI-USDT-SWAP_LONG": {
+    "symbol": "ZHONGJI-USDT-SWAP",
+    "direction": "LONG",
+    "target_level": 54.57725,
+    "created_time": "2026-12-28T02:49:50.714183+00:00",
+    "score": 73
   }
 }
