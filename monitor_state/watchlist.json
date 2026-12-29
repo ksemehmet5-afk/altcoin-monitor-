@@ -1,9 +1,16 @@
 {
-  "HOME-USDT-SWAP_SHORT": {
-    "symbol": "HOME-USDT-SWAP",
-    "direction": "SHORT",
-    "target_level": 0.009818212500000001,
-    "created_time": "2026-12-28T10:38:56.600281+00:00",
-    "score": 55
+  "USELESS-USDT-SWAP_LONG": {
+    "symbol": "USELESS-USDT-SWAP",
+    "direction": "LONG",
+    "target_level": 0.110635,
+    "created_time": "2026-12-29T03:40:21.121190+00:00",
+    "score": 46
+  },
+  "ZHIPU-USDT-SWAP_LONG": {
+    "symbol": "ZHIPU-USDT-SWAP",
+    "direction": "LONG",
+    "target_level": 51.96425,
+    "created_time": "2026-12-29T03:40:21.121190+00:00",
+    "score": 60
   }
 }
