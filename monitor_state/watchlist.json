@@ -1,9 +1,9 @@
 {
-  "CC-USDT-SWAP_SHORT": {
-    "symbol": "CC-USDT-SWAP",
-    "direction": "SHORT",
-    "target_level": 0.09579125,
-    "created_time": "2026-12-29T11:39:07.937880+00:00",
-    "score": 58
+  "BASED-USDT-SWAP_LONG": {
+    "symbol": "BASED-USDT-SWAP",
+    "direction": "LONG",
+    "target_level": 0.06595625,
+    "created_time": "2026-12-29T19:07:43.252913+00:00",
+    "score": 49
   }
 }
