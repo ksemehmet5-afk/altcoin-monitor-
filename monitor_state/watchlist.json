@@ -1,9 +1,16 @@
 {
-  "BASED-USDT-SWAP_LONG": {
-    "symbol": "BASED-USDT-SWAP",
+  "CC-USDT-SWAP_LONG": {
+    "symbol": "CC-USDT-SWAP",
     "direction": "LONG",
-    "target_level": 0.06595625,
-    "created_time": "2026-12-29T19:07:43.252913+00:00",
-    "score": 49
+    "target_level": 0.09022787500000001,
+    "created_time": "2026-12-30T00:32:17.394415+00:00",
+    "score": 43
+  },
+  "DRAM-USDT-SWAP_SHORT": {
+    "symbol": "DRAM-USDT-SWAP",
+    "direction": "SHORT",
+    "target_level": 38.95775,
+    "created_time": "2026-12-30T00:32:17.394415+00:00",
+    "score": 56
   }
 }
