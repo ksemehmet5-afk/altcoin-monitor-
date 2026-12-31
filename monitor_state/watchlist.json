@@ -1,58 +1,30 @@
 {
-  "DASH-USDT-SWAP_LONG": {
-    "symbol": "DASH-USDT-SWAP",
+  "ATOM-USDT-SWAP_LONG": {
+    "symbol": "ATOM-USDT-SWAP",
     "direction": "LONG",
-    "target_level": 34.513125,
-    "created_time": "2026-12-31T01:55:52.258531+00:00",
-    "score": 59
-  },
-  "KORU-USDT-SWAP_LONG": {
-    "symbol": "KORU-USDT-SWAP",
-    "direction": "LONG",
-    "target_level": 5.73145,
-    "created_time": "2026-12-31T01:55:52.258531+00:00",
-    "score": 62
-  },
-  "PENGU-USDT-SWAP_LONG": {
-    "symbol": "PENGU-USDT-SWAP",
-    "direction": "LONG",
-    "target_level": 0.00370905,
-    "created_time": "2026-12-31T01:55:52.258531+00:00",
-    "score": 49
-  },
-  "PUMP-USDT-SWAP_LONG": {
-    "symbol": "PUMP-USDT-SWAP",
-    "direction": "LONG",
-    "target_level": 0.00363325,
-    "created_time": "2026-12-31T01:55:52.258531+00:00",
-    "score": 71
-  },
-  "SOL-USDT-SWAP_LONG": {
-    "symbol": "SOL-USDT-SWAP",
-    "direction": "LONG",
-    "target_level": 60.5475,
-    "created_time": "2026-12-31T01:55:52.258531+00:00",
-    "score": 56
-  },
-  "STRK-USDT-SWAP_LONG": {
-    "symbol": "STRK-USDT-SWAP",
-    "direction": "LONG",
-    "target_level": 0.074724125,
-    "created_time": "2026-12-31T01:55:52.258531+00:00",
+    "target_level": 0.9942149999999998,
+    "created_time": "2026-12-31T08:51:07.725703+00:00",
     "score": 44
   },
-  "ZHIPU-USDT-SWAP_LONG": {
-    "symbol": "ZHIPU-USDT-SWAP",
+  "RIVER-USDT-SWAP_LONG": {
+    "symbol": "RIVER-USDT-SWAP",
     "direction": "LONG",
-    "target_level": 43.56375,
-    "created_time": "2026-12-31T01:55:52.258531+00:00",
-    "score": 69
+    "target_level": 1.48766875,
+    "created_time": "2026-12-31T08:51:07.725703+00:00",
+    "score": 43
   },
-  "ZHONGJI-USDT-SWAP_LONG": {
-    "symbol": "ZHONGJI-USDT-SWAP",
+  "SOXL-USDT-SWAP_LONG": {
+    "symbol": "SOXL-USDT-SWAP",
     "direction": "LONG",
-    "target_level": 53.30525,
-    "created_time": "2026-12-31T01:55:52.258531+00:00",
-    "score": 66
+    "target_level": 33.891000000000005,
+    "created_time": "2026-12-31T08:51:07.725703+00:00",
+    "score": 58
+  },
+  "ZAMA-USDT-SWAP_LONG": {
+    "symbol": "ZAMA-USDT-SWAP",
+    "direction": "LONG",
+    "target_level": 0.042827875,
+    "created_time": "2026-12-31T08:51:07.725703+00:00",
+    "score": 60
   }
 }
